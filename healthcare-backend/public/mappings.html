@@ -1,0 +1,19 @@
+
+<!DOCTYPE html><html><head>
+<title>Mappings</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/utils.js"></script>
+<script src="js/mappings.js" defer></script>
+</head><body>
+<header><h1>Patient-Doctor Mappings</h1></header>
+<nav><a href="patients.html">Patients</a><a href="doctors.html">Doctors</a><a href="mappings.html">Mappings</a><a href="#" onclick="logout()">Logout</a></nav>
+<div class="container">
+  <h2>Assign Doctor to Patient</h2>
+  <form id="mapping-form">
+    <select id="patient-select"></select>
+    <select id="doctor-select"></select>
+    <button type="submit">Assign</button>
+  </form>
+  <h2>All Mappings</h2>
+  <div id="mappings-list" class="list"></div>
+</div></body></html>

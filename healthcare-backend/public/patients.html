@@ -1,0 +1,19 @@
+
+<!DOCTYPE html><html><head>
+<title>Patients</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/utils.js"></script>
+<script src="js/patients.js" defer></script>
+</head><body>
+<header><h1>Patients</h1></header>
+<nav><a href="patients.html">Patients</a><a href="doctors.html">Doctors</a><a href="mappings.html">Mappings</a><a href="#" onclick="logout()">Logout</a></nav>
+<div class="container">
+  <h2>Add Patient</h2>
+  <form id="patient-form">
+    <input type="text" name="name" placeholder="Name" required />
+    <input type="number" name="age" placeholder="Age" required />
+    <button type="submit">Add</button>
+  </form>
+  <h2>Your Patients</h2>
+  <div id="patients-list" class="list"></div>
+</div></body></html>
